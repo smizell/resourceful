@@ -517,5 +517,3 @@ Cross-origin resource sharing headers and documentation are not generated. Relev
 
 ### Content negotiation
 Resourceful defaults to `application/json` for all responses. Multiple response format support is not addressed.
-
----
