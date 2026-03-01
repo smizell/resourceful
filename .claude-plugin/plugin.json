@@ -1,0 +1,12 @@
+{
+  "name": "resourceful",
+  "version": "1.0.0",
+  "description": "Design APIs using the Resourceful methodology — use-case first, domain language, OpenAPI output.",
+  "author": {
+    "name": "Stephen Mizell",
+    "url": "https://github.com/smizell"
+  },
+  "homepage": "https://github.com/smizell/resourceful",
+  "repository": "https://github.com/smizell/resourceful",
+  "license": "MIT"
+}
