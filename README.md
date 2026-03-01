@@ -12,7 +12,7 @@ This skill makes this possible by helping you write a **Resource Document** whic
 Register Resourceful as a plugin marketplace, then install it:
 
 ```
-/plugin marketplace add smizell/resourceful
+/plugin marketplace add smizell/resourceful-marketplace
 /plugin install resourceful@smizell
 ```
 
