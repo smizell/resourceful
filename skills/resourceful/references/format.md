@@ -87,6 +87,8 @@ Properties are scalar values only. Structured types belong in Relationships.
 
 Defaults: optional, read-write. Unannotated properties need no parentheses.
 
+Only set `readonly` or `writeonly` if the need calls for it, usually when there are `create` or `update` actions. An API with only GET requests does not need `readonly` for all properties as it's not needed. These annotations are meant to include/remove properties in requests and responses.
+
 ### Examples
 
 ```markdown
@@ -344,6 +346,8 @@ The optional `# Conventions` section appears at the bottom of the Resourceful Do
 - strict: false
 - actionUrls: false
 ```
+
+Only change defaults if the user asks for the change. For example, don't set `actionUrls` to `false` because a design isn't including actions.
 
 ### Available Conventions
 

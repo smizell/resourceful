@@ -1,6 +1,6 @@
 {
   "name": "resourceful",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Design APIs using the Resourceful approach to API design, start with use cases, use a design document, generate OpenAPI.",
   "author": {
     "name": "Stephen Mizell",
